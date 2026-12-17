@@ -1,15 +1,14 @@
 {
   "mappings": [
-    "/content/we-healthcare/language-masters/en:/",
-    "/content/we-healthcare/language-masters/en/:/en/",
-    "/content/we-healthcare/configuration:/.helix/config.json",
-    "/content/we-healthcare/metadata:/metadata.json",
-    "/content/we-healthcare/redirects:/redirects.json",
-    "/content/we-healthcare/graphql:/graphql.json",
-    "/content/we-healthcare/placeholders:/placeholders.json"
+    "/content/cjacquemin/bcv-lea-morel-web/language-masters/en:/",
+    "/content/cjacquemin/bcv-lea-morel-web/language-masters/en/:/en/",
+    "/content/cjacquemin/bcv-lea-morel-web/configuration:/.helix/config.json",
+    "/content/cjacquemin/bcv-lea-morel-web/metadata:/metadata.json",
+    "/content/cjacquemin/bcv-lea-morel-web/redirects:/redirects.json",
+    "/content/cjacquemin/bcv-lea-morel-web/placeholders:/placeholders.json"
   ],
   "includes": [
-    "/content/we-healthcare/",
-    "/content/dam/we-healthcare/"
+    "/content/cjacquemin/bcv-lea-morel-web/",
+    "/content/dam/cjacquemin/bcv-lea-morel-web/"
   ]
 }
